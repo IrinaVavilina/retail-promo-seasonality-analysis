@@ -25,7 +25,7 @@
 *   **Стек:** `Python`, `pandas`, `numpy`, `scipy`, `statsmodels`, `matplotlib`, `seaborn`.
 
 ## 📂 Структура репозитория
-*   `code` — полный пайплайн анализа данных (EDA, проверка гипотез, регрессия, визуализация).
+*   [`code`](https://github.com/IrinaVavilina/retail-promo-seasonality-analysis/blob/main/code) — полный пайплайн анализа данных (EDA, проверка гипотез, регрессия, визуализация).
 *   `figures` — итоговые графики и диаграммы.
 *   `article` — оригинальный текст научной статьи.
 *   `data` — описание и структура датасета.
