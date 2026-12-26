@@ -28,4 +28,4 @@
 *   [`code.ipynb`](https://github.com/IrinaVavilina/retail-promo-seasonality-analysis/blob/main/code.ipynb) — полный пайплайн анализа данных (EDA, проверка гипотез, регрессия, визуализация).
 *   [`figures`](https://github.com/IrinaVavilina/retail-promo-seasonality-analysis/tree/main/figures) — итоговые графики и диаграммы.
 *   [`article.pdf`](https://github.com/IrinaVavilina/retail-promo-seasonality-analysis/blob/main/article.pdf) — оригинальный текст научной статьи.
-*   [`data`](https://github.com/IrinaVavilina/retail-promo-seasonality-analysis/blob/main/data) — описание и структура датасета.
+*   [`date`](https://github.com/IrinaVavilina/retail-promo-seasonality-analysis/blob/main/data) — описание и структура датасета.
